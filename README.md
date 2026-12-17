@@ -1,16 +1,52 @@
-# React + Vite
+# AI Research Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An AI-powered research assistant that helps users explore topics, gather information from web sources, and generate structured research reports.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Research on user-provided topics.
+- Automatic correction of topic spelling errors.
+- Web-based information retrieval.
+- Retrieval-Augmented Generation (RAG).
+- Research reports with citations and references.
+- Interactive question answering based on research.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, Vite
+- **Backend:** Python, FastAPI
+- **AI:** Gemini API
+- **Search:** Tavily
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+AI-Research-Assistant/
+├── backend/
+├── public/
+├── src/
+├── index.html
+├── package.json
+└── README.md
+```
+
+## Getting Started
+
+**Frontend**
+```bash
+npm install
+npm run dev
+```
+
+**Backend**
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+Configure the required API keys before running the application.
+
+## License
+
+This project is developed for educational and learning purposes.
